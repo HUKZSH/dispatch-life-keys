@@ -1,0 +1,4 @@
+# dispatch-life keys v1
+# One line per customer:  CODE  BIND  on|off   # note
+# Turn a customer off by changing "on" to "off". Turn it back on the same way.
+# Lines starting with # are ignored. Do not change the first line.
