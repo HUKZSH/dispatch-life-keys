@@ -1,12 +1,2 @@
 # dispatch-life keys v1
 # One line per key: HASH on|off  # number. Change on to off to turn a key off.
-33be799be85f3fb238a02c4e3b2cfd16 on  # 01
-714a28eb646a52db54bc43db7c03e114 on  # 02
-8fc9092eb077465e840ecce30f68b73e on  # 03
-411b0541ba044c4ab7866ff285fdf5a8 on  # 04
-f1e46489e94d36d7e4d2206de775f944 on  # 05
-ad38c9e4764d1c416e3711014477f468 on  # 06
-fcbc67eb2c0be34bb6d8316e4b22885e on  # 07
-fe3193113261558148e4110b509cfde9 on  # 08
-13f3b1f3ef900ee068751072fd283978 on  # 09
-5984e9ef482b8b65c31b532ae381a9ad on  # 10
